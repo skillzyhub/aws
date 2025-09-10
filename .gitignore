@@ -1,0 +1,52 @@
+# Terraform files
+terraform/**/*.tfstate
+terraform/**/*.tfstate.*
+terraform/**/*.tfvars.local
+terraform/**/*.auto.tfvars
+terraform/**/*.tfplan
+terraform/**/crash.log
+terraform/**/crash.*.log
+
+# Terraform directories
+terraform/**/.terraform/
+terraform/**/.terraform.lock.hcl
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# SSH keys
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# Sensitive configuration
+terraform/**/terraform.tfvars.local
+terraform/**/secrets.tfvars
+terraform/**/*.secret
+
+# Log files
+*.log
+terraform.log
+
+# Temporary files
+tmp/
+temp/
+.tmp/
